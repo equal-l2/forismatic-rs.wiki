@@ -1,1 +1,1 @@
-Welcome to the forismatic-rs wiki!
+Here's nothing now.
